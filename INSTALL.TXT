@@ -1,0 +1,118 @@
+DIALMISS  Starfall Sentinel for The Major BBS v10          Install Guide  v1.0
+==============================================================================
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+Starfall Sentinel is an original real-time ANSI missile-defense game.
+Warheads rain down on the domed cities of the moon Halcyon; your callers
+steer a crosshair and fire interceptors from up to three batteries.
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  DIALMISS installs no runtimes and no registry entries.
+- Callers need an ANSI terminal (SyncTERM, NetRunner, DialComm, mTelnet,
+  qodem...).  80x24 or larger.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALMISS-v1.0-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALMISS-v1.0.zip into C:\BBSV10, keeping folders.
+3. Start the BBS.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALMISS.DLL   the game
+    DIALMISS.MDF   module definition
+    DIALMISS.MSG   options and texts (the BBS builds DIALMISS.MCV from it)
+In C:\BBSV10\DIALMISS (everything else):
+    DIALMISS.TXT   this guide          DIALMISS.RLN  release notes
+    DIALMRG.EXE    keeps your MSG edits when you upgrade
+    DIALUNIN.EXE   uninstaller (installer version only)
+Created by the game:
+    DIALMISS.HSC   Hall of Fame        DIALMISS.CFG  settings screen values
+    DIALMISS.LOG   one line per game (renamed DIALMISS.OLD at 1 MB)
+
+ADD IT TO THE MENU TREE (required)
+In the Menu Tree editor add a module page for "DIALMISS Missile Defense",
+for example in your Games menu.  The BBS only loads the module while a
+menu page uses it.  If it is missing from the offline Menu Tree editor's
+pick list, add the page with Menu Magician while the BBS is running.
+
+CHECK IT LOADED
+After adding the page, restart the BBS.  In the audit trail look for:
+    DIALMISS LOADED              every start
+If you see DIALMISS OLD DIALMISS.MSG instead, the DIALMISS.MSG in
+C:\BBSV10 is not the one from this release: install it again.  The game
+switches itself off rather than risk the BBS.
+
+PLAYING
+    Arrows or W A S D    move the crosshair (Shift+W A S D moves farther)
+    Space, Enter or F    fire from the nearest battery
+    1  2  3              fire from the left, centre or right battery
+    P pause   Q leave the battle   Ctrl-R redraw the screen
+The game menu has P Play, H How to play, S Hall of Fame and X Exit.
+Callers with the sysop key also get C Settings and R Reset the Hall of Fame.
+
+SETTINGS
+Every option is in DIALMISS.MSG (edit with your usual configuration
+tool, under "DIALMISS Starfall Sentinel").  Sysops can also change the
+game options live on the settings screen (C on the game menu); those are
+saved in DIALMISS\DIALMISS.CFG and apply to the next game, no restart.
+Set "Let the sysop screen override these?" to NO to use only the MSG.
+
+Highlights:
+    Difficulty, enemy speed and speed-up per wave
+    Domes (1-6), batteries (1-3), interceptors per battery
+    Burst radius and time, interceptor speed, chain reactions
+    Splitting warheads, raider ships, seekers (each on or off)
+    Bonus dome every N points; last wave (0 = endless)
+    Frames per second (default 10) and most bytes per frame (2000):
+      lower both for modem callers.  The game plays at the same speed
+      at any frame rate; a slow line just gets fewer frames.
+    Colour theme COLOR, AMBER, GREEN or MONO; starfield; beeps
+    Refuse pages while playing; hide the cursor while playing
+    Idle seconds before auto-pause (the game ends after 3x as long)
+    Game time limit; key needed to play; Hall of Fame size (5-15)
+    Game name shown in the status bar
+
+UPGRADING
+The installer keeps a copy of the old files in DIALMISS\BACKUP and merges
+your DIALMISS.MSG text and option edits into the new DIALMISS.MSG.
+Zip users: copy C:\BBSV10\DIALMISS.MSG to C:\BBSV10\DIALMISS\OLD.MSG
+before unzipping, then run in C:\BBSV10:
+    DIALMISS\DIALMRG DIALMISS\OLD.MSG DIALMISS.MSG DIALMISS.MSG
+
+UNINSTALL
+Run C:\BBSV10\DIALMISS\DIALUNIN.EXE with the BBS shut down, then remove
+the module page from the Menu Tree.  It asks whether to keep the Hall of
+Fame.
+
+TESTING
+Every build runs the full test suite before anything is packaged:
+thousands of simulated games checked against a strict terminal model
+(nothing ever drawn off screen, every byte budget kept), keyboard
+decoding, pause/quit/idle/time limits, damaged Hall of Fame and settings
+files, and the real module code driven through a stand-in BBS with eight
+players at once, hangups and the settings screen.
+
+SOURCES
+    The Major BBS v10 module SDK and Developer's Guide (polling routines,
+      btuchi, btuoba, NOINJO, FSD, MSG options)
+      https://github.com/TheMajorBBS/MBBS-v10-module-SDK
+    MBBSEmu (MSG option numbering)  https://github.com/mbbsemu/MBBSEmu
+    ECMA-48 (ANSI X3.64) escape sequences; IBM PC code page 437
+    Bresenham line algorithm (IBM Systems Journal, 1965)
+    Marsaglia, "Xorshift RNGs" (Journal of Statistical Software, 2003)
+
+CREDITS
+    Marc (Dialsoft)          idea, design, testing on a live board
+    Claude (Anthropic AI)    design, code, builds and tests
+Starfall Sentinel is an original game: its name, story, artwork and code
+are its own.
