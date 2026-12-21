@@ -7,6 +7,18 @@
 Newest first. Each `## vX.Y` section becomes a GitHub release (zip + Setup.exe)
 and is shipped inside the package as DIALMISS\DIALMISS.RLN.
 
+## v1.1 (2026-12-21) North American English
+
+> All game text, the sysop settings screen, help, install guide and release notes now use North American English spelling.
+
+Changed
+- Spelling switched to North American English everywhere callers and
+  sysops read it: "Color theme" on the settings screen, "center" battery
+  in the help, "canceled" for a canceled Hall of Fame reset, and the
+  same in the install guide and notes.
+- No gameplay or option changes. Upgrading keeps your settings: the
+  installer merges DIALMISS.MSG as before (MSGVER is still 1).
+
 ## v1.0 (2026-12-21) First release
 
 New
@@ -29,7 +41,7 @@ New
 - Title screen, how-to-play screen, after-action report.
 - More than 30 sysop options: difficulty, speeds, domes, batteries,
   interceptors, burst size and time, enemy types, chain reactions, bonus
-  domes, last wave, frame rate, bytes per frame, colour themes (COLOR,
+  domes, last wave, frame rate, bytes per frame, color themes (COLOR,
   AMBER, GREEN, MONO), starfield, beeps, idle pause, game time limit,
   play key, game name. All on a sysop settings screen (key C on the game
   menu) that applies to the next game, no restart needed.

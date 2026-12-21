@@ -1,4 +1,4 @@
-DIALMISS  Starfall Sentinel for The Major BBS v10          Install Guide  v1.0
+DIALMISS  Starfall Sentinel for The Major BBS v10          Install Guide  v1.1
 ==============================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -14,7 +14,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALMISS-v1.0-Setup.exe.
+2. Double-click DIALMISS-v1.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -23,7 +23,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALMISS-v1.0.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALMISS-v1.1.zip into C:\BBSV10, keeping folders.
 3. Start the BBS.
 
 WHAT GETS INSTALLED
@@ -55,7 +55,7 @@ switches itself off rather than risk the BBS.
 PLAYING
     Arrows or W A S D    move the crosshair (Shift+W A S D moves farther)
     Space, Enter or F    fire from the nearest battery
-    1  2  3              fire from the left, centre or right battery
+    1  2  3              fire from the left, center or right battery
     P pause   Q leave the battle   Ctrl-R redraw the screen
 The game menu has P Play, H How to play, S Hall of Fame and X Exit.
 Callers with the sysop key also get C Settings and R Reset the Hall of Fame.
@@ -76,7 +76,7 @@ Highlights:
     Frames per second (default 10) and most bytes per frame (2000):
       lower both for modem callers.  The game plays at the same speed
       at any frame rate; a slow line just gets fewer frames.
-    Colour theme COLOR, AMBER, GREEN or MONO; starfield; beeps
+    Color theme COLOR, AMBER, GREEN or MONO; starfield; beeps
     Refuse pages while playing; hide the cursor while playing
     Idle seconds before auto-pause (the game ends after 3x as long)
     Game time limit; key needed to play; Hall of Fame size (5-15)
