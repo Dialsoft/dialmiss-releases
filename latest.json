@@ -1,14 +1,14 @@
 {
   "name": "DIALMISS",
   "description": "Starfall Sentinel: a real-time ANSI missile-defense game for The Major BBS v10",
-  "version": "1.4.1",
-  "tag": "DIALMISS-v1.4.1",
-  "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialmiss-releases/releases/download/DIALMISS-v1.4.1/DIALMISS-v1.4.1-Setup.exe",
-  "setup_size": 358960,
-  "zip": "https://github.com/Dialsoft/dialmiss-releases/releases/download/DIALMISS-v1.4.1/DIALMISS-v1.4.1.zip",
-  "zip_size": 91512,
-  "release": "https://github.com/Dialsoft/dialmiss-releases/releases/tag/DIALMISS-v1.4.1",
+  "version": "1.4.2",
+  "tag": "DIALMISS-v1.4.2",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialmiss-releases/releases/download/DIALMISS-v1.4.2/DIALMISS-v1.4.2-Setup.exe",
+  "setup_size": 359154,
+  "zip": "https://github.com/Dialsoft/dialmiss-releases/releases/download/DIALMISS-v1.4.2/DIALMISS-v1.4.2.zip",
+  "zip_size": 91757,
+  "release": "https://github.com/Dialsoft/dialmiss-releases/releases/tag/DIALMISS-v1.4.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialmiss-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialmiss-releases/main/INSTALL.TXT"
 }
